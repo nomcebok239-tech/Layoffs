@@ -44,6 +44,4 @@ Importance of data quality in analysis
 Techniques for handling missing and duplicate data
 Preparing datasets for business intelligence and reporting tools
 
-👤 Author
-Nomcebo Khumalo
-Aspiring Data Analyst
+
